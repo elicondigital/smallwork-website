@@ -10,7 +10,7 @@ title: Home
     <p class="hero__sub">Build AI-powered web applications with a unified multi-provider AI gateway, server-rendered templates, JSON APIs, vector search, and enterprise features — without the overhead of a large framework.</p>
     <div class="hero__actions">
       <a href="{{ '/docs/getting-started/' | relative_url }}" class="btn btn--primary">Get Started</a>
-      <a href="https://github.com/atr0t0s/smallwork" class="btn btn--outline" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/elicondigital/smallwork" class="btn btn--outline" target="_blank" rel="noopener">GitHub</a>
     </div>
     <div class="hero__code">
 {% highlight bash %}
